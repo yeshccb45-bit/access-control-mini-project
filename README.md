@@ -60,7 +60,17 @@ For option `4`, entering `ADMIN` (case-insensitive) displays `Access Granted!`. 
 
 Non-numeric input is rejected with a prompt to enter a number from 1 to 5. A numeric choice outside that range displays `Invalid choice!`.
 
-## Object-oriented concepts
+## OOP concepts used in this project
+
+| Concept | Where it appears |
+| --- | --- |
+| Class and object | `User`, `Admin`, and `Secret` define types; `Main` creates `Admin` and `Secret` objects. |
+| Encapsulation | `User` and `Secret` keep their fields `private`; `User` provides getters. |
+| Inheritance | `Admin extends User` and initializes inherited fields with `super(...)`. |
+| Abstraction | `User` is abstract and declares `displayDetails()` without implementing it. |
+| Polymorphism | `Admin` overrides `displayDetails()` with administrator-specific behavior. |
+| Constructors | `User`, `Admin`, and `Secret` constructors initialize object data. |
+| Method overriding | `Admin.displayDetails()` uses `@Override` to implement the abstract method from `User`. |
 
 ### Abstraction
 
